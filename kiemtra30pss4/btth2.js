@@ -1,0 +1,15 @@
+const n = 1; 
+let count = 0;
+
+for (let i = 1; i <= 50; i++) {
+    if (i % 3 ===0) {
+        console.log("Fizz");
+        count ++;
+    } else if (i % 5 ===0) {
+        console.log("Buzz");
+    } else if (i % 3 === 0 && i % 5 === 0) {
+        console.log("FizzBuzz");
+    } else {
+        console.log(i);
+    }
+}
